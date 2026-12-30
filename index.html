@@ -105,6 +105,14 @@ nav.links a:hover{color:var(--fg)}
 .rows a:hover h3{color:var(--gold)}
 @media(max-width:720px){.feat{grid-template-columns:minmax(0,1fr)}.rows a{grid-template-columns:minmax(0,1fr) auto}.rows .kind{display:none}}
 
+.wide{margin-top:clamp(16px,2vw,28px)}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px)}
+.wide .vcard .frame{aspect-ratio:21/9}
+.vcard.tall .frame{aspect-ratio:9/14}
+.vcard.tall h3{font-size:clamp(24px,2.4vw,32px)}
+.vcard.tall .meta{flex-wrap:wrap;gap:6px 16px}
+@media(max-width:720px){.reels{grid-template-columns:minmax(0,1fr)}}
+
 /* stills */
 .stills header{margin-bottom:48px}
 .stills header h2{margin-top:14px}
@@ -249,6 +257,29 @@ dialog#player .link-arrow{display:inline-block;margin-top:14px}
       </div><a class="ytlink" href="https://www.youtube.com/watch?v=eC_lNwBphkI" target="_blank" rel="noopener">Película completa en YouTube ↗</a></div>
     </div>
 
+
+    <div class="wide">
+      <div class="vcard" role="button" tabindex="0" data-src="v_platense.mp4" data-title="Club Atlético Platense">
+        <div class="frame"><img src="g_platense.jpg" alt="Camiseta de Platense sobre el césped, fotograma del video institucional" loading="lazy"><span class="play">Reproducir · 1:35</span></div>
+        <div class="meta"><h3>Club Atlético Platense</h3><span class="kind">Video institucional</span></div>
+      </div>
+    </div>
+
+    <div class="reels">
+      <div class="vcard tall" role="button" tabindex="0" data-src="v_roiland.mp4" data-title="Roiland Fest">
+        <div class="frame"><img src="g_roiland.jpg" alt="Invitadas brindando en una fiesta al aire libre con luces colgantes, fotograma del video" loading="lazy"><span class="play">Reproducir · 1:19</span></div>
+        <div class="meta"><h3>Roiland Fest</h3><span class="kind">Recap de evento</span></div>
+      </div>
+      <div class="vcard tall" role="button" tabindex="0" data-src="v_baas.mp4" data-title="BAAS 2024">
+        <div class="frame"><img src="g_baas.jpg" alt="Fachada de Goldencenter Eventos con el logo de los 10 años de BAAS" loading="lazy"><span class="play">Reproducir · 1:22</span></div>
+        <div class="meta"><h3>BAAS 2024</h3><span class="kind">Recap de feria</span></div>
+      </div>
+      <div class="vcard tall" role="button" tabindex="0" data-src="v_chanta.mp4" data-title="Abasto Carlos Gardel">
+        <div class="frame"><img src="g_chanta.jpg" alt="Sala de un espectáculo de tango con escenario, fotograma del reel" loading="lazy"><span class="play">Reproducir · 0:58</span></div>
+        <div class="meta"><h3>Abasto Carlos Gardel</h3><span class="kind">Reel</span></div>
+      </div>
+    </div>
+
     <div class="rows">
       <a href="https://www.youtube.com/watch?v=FiJA5FC0q64" target="_blank" rel="noopener"><h3>Ivan y Nahir</h3><span class="kind">Raconto de boda</span><span class="dur">3:56 ↗</span></a>
       <a href="https://www.youtube.com/watch?v=QbJyDjAzB0I" target="_blank" rel="noopener"><h3>Recap de evento TRF</h3><span class="kind">Recap audiovisual</span><span class="dur">2:36 ↗</span></a>
@@ -333,7 +364,7 @@ dialog#player .link-arrow{display:inline-block;margin-top:14px}
   document.querySelectorAll('.vcard[data-src]').forEach(function(a){
     function open(){
       document.getElementById('ptitle').textContent=a.dataset.title;
-      var y=document.getElementById('pyt');y.href=a.dataset.yt;y.textContent=a.dataset.ytlabel+' ↗';
+      var y=document.getElementById('pyt');if(a.dataset.yt){y.hidden=false;y.href=a.dataset.yt;y.textContent=a.dataset.ytlabel+' ↗';}else{y.hidden=true;}
       v.src=a.dataset.src;d.showModal();v.play().catch(function(){});
     }
     a.addEventListener('click',open);
