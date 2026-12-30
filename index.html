@@ -106,12 +106,12 @@ nav.links a:hover{color:var(--fg)}
 @media(max-width:720px){.feat{grid-template-columns:minmax(0,1fr)}.rows a{grid-template-columns:minmax(0,1fr) auto}.rows .kind{display:none}}
 
 .wide{margin-top:clamp(16px,2vw,28px)}
-.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px)}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px)}
 .wide .vcard .frame{aspect-ratio:21/9}
 .vcard.tall .frame{aspect-ratio:9/14}
-.vcard.tall h3{font-size:clamp(24px,2.4vw,32px)}
+.vcard.tall h3{font-size:clamp(22px,2vw,28px)}
 .vcard.tall .meta{flex-wrap:wrap;gap:6px 16px}
-@media(max-width:720px){.reels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* stills */
 .stills header{margin-bottom:48px}
@@ -277,6 +277,10 @@ dialog#player .link-arrow{display:inline-block;margin-top:14px}
       <div class="vcard tall" role="button" tabindex="0" data-src="v_chanta.mp4" data-title="Abasto Carlos Gardel">
         <div class="frame"><img src="g_chanta.jpg" alt="Sala de un espectáculo de tango con escenario, fotograma del reel" loading="lazy"><span class="play">Reproducir · 0:58</span></div>
         <div class="meta"><h3>Abasto Carlos Gardel</h3><span class="kind">Reel</span></div>
+      </div>
+      <div class="vcard tall" role="button" tabindex="0" data-src="v_sofitel.mp4" data-title="Maratón Sofitel · Gamma Herramientas">
+        <div class="frame"><img src="g_sofitel.jpg" alt="Corredores en un parque durante la maratón Sofitel, fotograma aéreo del video" loading="lazy"><span class="play">Reproducir · 1:03</span></div>
+        <div class="meta"><h3>Maratón Sofitel</h3><span class="kind">Cobertura de evento</span></div>
       </div>
     </div>
 
