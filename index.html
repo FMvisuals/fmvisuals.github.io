@@ -106,6 +106,9 @@ nav.links a:hover{color:var(--fg)}
 @media(max-width:720px){.feat{grid-template-columns:minmax(0,1fr)}.rows a{grid-template-columns:minmax(0,1fr) auto}.rows .kind{display:none}}
 
 .wide{margin-top:clamp(16px,2vw,28px)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.trio .vcard .frame{aspect-ratio:16/9}
+@media(max-width:720px){.trio{grid-template-columns:minmax(0,1fr)}}
 .reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(16px,2vw,28px)}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
 .duo .vcard .frame{aspect-ratio:16/9}
@@ -253,10 +256,10 @@ dialog#player .link-arrow{display:inline-block;margin-top:14px}
         <div class="frame"><img src="g_palacio.jpg" alt="Hall de entrada del Palacio Sans Souci iluminado, fotograma del video" loading="lazy"><span class="play">Reproducir · 0:33</span></div>
         <div class="meta"><h3>Boda en Palacio Sans Souci</h3><span class="kind">Highlight</span></div>
       </div><a class="ytlink" href="https://www.youtube.com/watch?v=nX1jtRmTDhU" target="_blank" rel="noopener">Ver en YouTube ↗</a></div>
-      <div class="vitem"><div class="vcard" role="button" tabindex="0" data-src="v_shab.mp4" data-title="Shab &amp; Julie, resumen" data-yt="https://www.youtube.com/watch?v=eC_lNwBphkI" data-ytlabel="Ver la película completa (2:46) en YouTube">
-        <div class="frame"><img src="g_novios.jpg" alt="Fotograma de la película de boda Shab y Julie: los novios y sus testigos posan a cámara" loading="lazy"><span class="play">Reproducir resumen · 0:29</span></div>
-        <div class="meta"><h3>Shab &amp; Julie</h3><span class="kind">Resumen de película</span></div>
-      </div><a class="ytlink" href="https://www.youtube.com/watch?v=eC_lNwBphkI" target="_blank" rel="noopener">Película completa en YouTube ↗</a></div>
+      <div class="vitem"><div class="vcard" role="button" tabindex="0" data-src="v_shab.mp4" data-title="Shab &amp; Julie, película de boda">
+        <div class="frame"><img src="g_shab.jpg" alt="Damas de honor con copas en un balcón de madera, fotograma de la película de boda Shab y Julie" loading="lazy"><span class="play">Reproducir · 2:46</span></div>
+        <div class="meta"><h3>Shab &amp; Julie</h3><span class="kind">Película de boda</span></div>
+      </div></div>
     </div>
 
 
@@ -268,6 +271,43 @@ dialog#player .link-arrow{display:inline-block;margin-top:14px}
       <div class="vcard" role="button" tabindex="0" data-src="v_baas.mp4" data-title="BAAS 2024">
         <div class="frame"><img src="g_baas.jpg" alt="Orador en el escenario del congreso BAAS 2024, fotograma del video" loading="lazy"><span class="play">Reproducir · 1:22</span></div>
         <div class="meta"><h3>BAAS 2024</h3><span class="kind">Recap de congreso</span></div>
+      </div>
+    </div>
+
+    <div class="wide duo">
+      <div class="vcard" role="button" tabindex="0" data-src="v_backgamma.mp4" data-title="Detrás de cámaras · Gamma Herramientas">
+        <div class="frame"><img src="g_backgamma.jpg" alt="Operador de cámara con monitor en un rodaje, fotograma del detrás de cámaras" loading="lazy"><span class="play">Reproducir · 2:08</span></div>
+        <div class="meta"><h3>Back Gamma</h3><span class="kind">Detrás de cámaras</span></div>
+      </div>
+      <div class="vcard" role="button" tabindex="0" data-src="v_tregar.mp4" data-title="Recap Tregar">
+        <div class="frame"><img src="g_tregar.jpg" alt="Dos chefs sonriendo en una cocina, fotograma del recap de Tregar" loading="lazy"><span class="play">Reproducir · 0:37</span></div>
+        <div class="meta"><h3>Recap Tregar</h3><span class="kind">Recap de evento</span></div>
+      </div>
+    </div>
+
+    <div class="wide duo">
+      <div class="vcard" role="button" tabindex="0" data-src="v_julifede.mp4" data-title="Edición en vivo · Juli &amp; Fede">
+        <div class="frame"><img src="g_julifede.jpg" alt="Novios frente a una casona, fotograma de la edición en vivo" loading="lazy"><span class="play">Reproducir · 2:10</span></div>
+        <div class="meta"><h3>Juli &amp; Fede</h3><span class="kind">Edición en vivo</span></div>
+      </div>
+      <div class="vcard" role="button" tabindex="0" data-src="v_pammax.mp4" data-title="Edición en vivo · Pam &amp; Max">
+        <div class="frame"><img src="g_pammax.jpg" alt="Jardín con arco de flores, fotograma de la edición en vivo" loading="lazy"><span class="play">Reproducir · 3:00</span></div>
+        <div class="meta"><h3>Pam &amp; Max</h3><span class="kind">Edición en vivo</span></div>
+      </div>
+    </div>
+
+    <div class="wide trio">
+      <div class="vcard" role="button" tabindex="0" data-src="v_boda2.mp4" data-title="Highlight de boda">
+        <div class="frame"><img src="g_boda2.jpg" alt="Novia con un ramo de calas, fotograma del highlight de boda" loading="lazy"><span class="play">Reproducir · 0:33</span></div>
+        <div class="meta"><h3>Boda, highlight</h3><span class="kind">Highlight de boda</span></div>
+      </div>
+      <div class="vcard" role="button" tabindex="0" data-src="v_backfran.mp4" data-title="Back Fran">
+        <div class="frame"><img src="g_backfran.jpg" alt="Modelo posando en una calle, fotograma del backstage" loading="lazy"><span class="play">Reproducir · 0:43</span></div>
+        <div class="meta"><h3>Back Fran</h3><span class="kind">Backstage</span></div>
+      </div>
+      <div class="vcard" role="button" tabindex="0" data-src="v_fd.mp4" data-title="Family Day · Lucero Norte">
+        <div class="frame"><img src="g_fd.jpg" alt="Familias jugando en un parque con sombrillas, fotograma del Family Day" loading="lazy"><span class="play">Reproducir · 0:34</span></div>
+        <div class="meta"><h3>Family Day</h3><span class="kind">Recap de evento</span></div>
       </div>
     </div>
 
